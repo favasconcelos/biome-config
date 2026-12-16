@@ -7,7 +7,7 @@ updates:
     groups:
       actions:
         patterns:
-          - '*'
+          - "*"
 
   - package-ecosystem: npm
     directory: /
@@ -16,7 +16,7 @@ updates:
     groups:
       dependencies:
         patterns:
-          - '*'
+          - "*"
         update-types:
           - minor
           - patch
